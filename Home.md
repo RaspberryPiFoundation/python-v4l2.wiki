@@ -6,4 +6,4 @@ Uploading to PyPI:
 1. Upload to PyPI Test: `python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 1. Upload to PyPI: `python3 -m twine upload dist/*`
 
-When uploading to PyPI you'll need to supply the credentials for the relevant user.
+When uploading to PyPI you'll need to supply the credentials for the relevant user (in future you'll need to supply an API token instead).
