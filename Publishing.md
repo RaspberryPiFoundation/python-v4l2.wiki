@@ -1,8 +1,8 @@
-Setting up PyPI tokens:
+## Setting up PyPI tokens:
 
 1. Log in to both https://test.pypi.org/ and https://pypi.org/
 1. Generate API tokens for each (use your name for the token name)
-1. Create `~/.pypirc` and place into it the following, pasting in the tokens from the step above:
+1. Create `~/.pypirc` and place into it the following (pasting in the tokens from the step above):
 ```
 [pypi]
 username = __token__
@@ -13,7 +13,7 @@ username = __token__
 password = pypi-AgENdG...
 ```
 
-Uploading to PyPI:
+## Uploading to PyPI:
 
 1. Ensure the package version is bumped up as appropriate.
 1. Build: `python setup.py sdist bdist_wheel` (you may need to `pip install wheel` first)
