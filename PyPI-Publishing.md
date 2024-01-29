@@ -16,7 +16,9 @@ password = pypi-AgENdG...
 ## Uploading to PyPI:
 
 1. Ensure the package version is bumped up as appropriate.
-1. Build: `python setup.py sdist bdist_wheel` (you may need to `pip install wheel` first)
+1. Check correct Python version is installed: `asdf install`
+1. Install requirements: `pip install wheel` and `pip install twine`
+1. Build: `python setup.py sdist bdist_wheel`
 1. Test the build: `python3 -m twine check dist/*`
 1. Upload to PyPI Test: `python3 -m twine upload --repository testpypi dist/*`
 1. Check the package at the URL supplied
